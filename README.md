@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |PREMESWAR KS| **Reg. No.:** |26014273 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |03/12/2026 | **Batch / Section:** |1 |
 
 ---
 
@@ -47,59 +47,65 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
-
 **Figure 1:** LVDT – construction and circuit diagram
+
+<img width="307" height="302" alt="image" src="https://github.com/user-attachments/assets/88af93eb-5360-4937-aa62-25225afe3572" />
+
 
 ## SIMULATION USING VIRTUAL LAB
 
-Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
-
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="381" height="742" alt="image" src="https://github.com/user-attachments/assets/57f5b182-71fe-4252-a8bb-c97a8c7650d7" />
 
-**Figure 2:** Virtual Lab – positive displacement of core
+<img width="1263" height="445" alt="image" src="https://github.com/user-attachments/assets/4f4088df-5e5b-484f-a681-bdd00616d8f4" />
+
+<img width="1197" height="412" alt="image" src="https://github.com/user-attachments/assets/58af49a0-e147-46bd-be33-c8763d3f7230" />
+
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="382" height="748" alt="image" src="https://github.com/user-attachments/assets/2f8b8273-76f2-453c-b3b9-55cac7a5e217" />
 
-**Figure 3:** Virtual Lab – negative displacement of core
+<img width="1191" height="400" alt="image" src="https://github.com/user-attachments/assets/b981bbc9-66c3-4ddb-8c06-bb91fcf13201" />
+
+<img width="1180" height="397" alt="image" src="https://github.com/user-attachments/assets/11cea4cd-2671-433a-bcfe-188325900ff7" />
+
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 7 V      Frequency f = 1000Hz      Null voltage = 0 V 
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |0.5 |0.22 |
+| 2 |1.0 |0.44 |
+| 3 |1.5 |0.66 |
+| 4 |2.0 |0.88 |
+| 5 |2.5 |1.10 |
+| 6 |3.0 |1.32 |
+| 7 |3.5 |1.54 |
+| 8 |4.0 |1.76 |
+| 9 |4.5 |1.98 |
+| 10 |5.0 |2.20 |
 
 ### B. Negative displacement of core
 
+
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |-0.5 |-0.22 |
+| 2 |-1.0 |-0.44 |
+| 3 |-1.5 |-0.66 |
+| 4 |-2.0 |-0.88 |
+| 5 |-2.5 |-1.10 |
+| 6 |-3.0 |-1.32 |
+| 7 |-3.5 |-1.54 |
+| 8 |-4.0 |-1.76 |
+| 9 |-4.5 |-1.98 |
+| 10 |-5.0 |-2.20 |
 
 ## FORMULA
 
@@ -111,10 +117,15 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="380" height="395" alt="image" src="https://github.com/user-attachments/assets/1206fb07-b1a2-424b-a4af-6118caebc2de" />
 
-**Figure 4:** LVDT characteristics
+
+
+<img width="365" height="327" alt="image" src="https://github.com/user-attachments/assets/6fe754a2-211b-4998-a02d-f90dc0062d80" />
+
 
 ## RESULT
+
+Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
 
 Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
