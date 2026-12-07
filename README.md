@@ -118,11 +118,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="380" height="395" alt="image" src="https://github.com/user-attachments/assets/1206fb07-b1a2-424b-a4af-6118caebc2de" />
+<img width="1032" height="427" alt="Screenshot 2026-12-07 085201" src="https://github.com/user-attachments/assets/fe08cd83-541d-4fa7-b35d-5c3a0cd4451b" />
 
-
-
-<img width="365" height="327" alt="image" src="https://github.com/user-attachments/assets/6fe754a2-211b-4998-a02d-f90dc0062d80" />
 
 
 ## RESULT
